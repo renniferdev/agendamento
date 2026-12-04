@@ -260,6 +260,6 @@ Mais detalhes em [ARQUITETURA.md](ARQUITETURA.md) e no diário de decisões [PRO
 
 ## Sobre o autor
 
-Sou Rennifer Amilton Teixeira, desenvolvedor em início de carreira com base em Node/TypeScript, Python e SQL. Construí este projeto para praticar um sistema multi-estabelecimento completo, com autenticação, regras de negócio sob concorrência, testes e publicação na nuvem.
+Sou Rennifer Amilton Teixeira, desenvolvedor back-end com 1 ano e 5 meses de experiência, baseado em Node/TypeScript, Python e SQL. Construí este produto do zero, de ponta a ponta: modelagem multi-estabelecimento, autenticação com Google, reservas seguras sob concorrência, 91 testes automatizados com CI, revisão de segurança e publicação em produção (Vercel, Render e Neon). Gosto de entregar software que funciona fora da minha máquina, com regras de negócio claras e fácil de manter.
 
 [GitHub](https://github.com/renniferdev) · [LinkedIn](https://linkedin.com/in/rennifer-amilton-teixeira-08983219a)
